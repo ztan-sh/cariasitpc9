@@ -1,0 +1,60 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body and basic layout */
+body {
+    background-image: url(shs.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: inline;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+   
+}
+
+
+
+/* Logo styles */
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 150px; /* Adjust the size as per requirement */
+    height: auto;
+    margin-right: 50px;
+
+}
+
+
+
+h1 {
+    font-size: 36px;
+    color: #ff7f00; /* A color complementing the logo */
+}
+
+p {
+    font-size: 50px;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ff7f00;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    z-index: 1000;
+}
+
+
